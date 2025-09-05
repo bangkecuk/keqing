@@ -20,7 +20,7 @@ const Header = () => {
         <div className="hidden xl:flex items-center gap-8">
           <Nav />
           <Link
-            href="https://bit.ly/aldisetyawan"
+            href="https://bangkecuk.github.io/aldisetyawan/"
             target="_blank"
             rel="noopener noreferrer"
           >
